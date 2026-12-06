@@ -7,7 +7,7 @@ A 3D-printable, adjustable axle-friction retrofit for wooden baby walkers/trolle
 ### Printed Parts (in [`output/`](output/))
 | Part | Qty | Material | Print Settings | Notes |
 | --- | --- | --- | --- | --- |
-| `drill_pilot_guide` | 1× | PLA or PETG | 3+ perimeters, 20%+ infill | `13.45 × 11.0 mm` alignment plug (`3.10 mm` center bore) for `16 mm` spade bit |
+| `drill_pilot_guide` | 4× | PLA or PETG | 3+ perimeters, 20%+ infill | `13.45 × 11.0 mm` alignment plug (`3.10 mm` center bore) for `16 mm` spade bit (one per hole in case a plug gets chewed on breakthrough) |
 | `acetal_tophat_bushing` | 4× | PETG (or ASA) | Flange-down (`Z=0`), 4+ perimeters / 100% infill, no supports | `1.92 mm` thrust flange, `16.35 mm` press-fit barrel, `12.50 mm` running bore, `15.50 mm` slit collet tail |
 | `split_pinch_clamp` | 4× | PETG or ASA | Flat on bed, 100% infill, no supports | `15.55 mm` ID low-profile collar (`23 mm` OD) with captured M3 nut pocket |
 
@@ -23,7 +23,7 @@ A 3D-printable, adjustable axle-friction retrofit for wooden baby walkers/trolle
 
 ### 1. Enlarge the Frame Holes (`13.5 mm` → `16 mm`)
 1. Do this **before assembling the trolley** (or remove the axles/wheels if already assembled) so you have clear access to both sides of the wooden side panels.
-2. Insert the printed **`drill_pilot_guide`** (`13.45 mm` OD plug) into an existing `13.5 mm` frame hole from the **inside** face. It is `11 mm` long (slightly shorter than the `12 mm` wood panel) so the spade bit's outer spurs won't hit the plastic immediately.
+2. Push one of the printed **`drill_pilot_guide`** (`13.45 mm` OD) plugs into each existing `13.5 mm` frame hole from the **inside** face. They are `11 mm` long (slightly shorter than the `12 mm` wood panel) so the spade bit's outer spurs won't hit the plastic immediately.
 3. From the **outside** face, place the center point of a **`16 mm` flat spade bit** into the `3.1 mm` pilot bore of the plug.
 4. Drill straight through at moderate speed until the spade bit breaks through the inner face (pushing the pilot plug out—or stop just before breakthrough and finish cleanly from the inside). Repeat for all 4 axle holes.
 

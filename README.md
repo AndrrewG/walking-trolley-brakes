@@ -1,6 +1,6 @@
 # Wooden Baby Walker Adjustable Friction Brake
 
-A 3D-printable, adjustable axle-friction retrofit for wooden baby walkers/trolleys with `12 mm` dowel axles and `13.5 mm` frame holes (`12 mm` frame thickness). Lets you tune rolling resistance smoothly from **free-running** all the way down to **wheel-traction limit** so new walkers don't outrun the trolley.
+A 3D-printable, adjustable axle-friction retrofit for wooden baby walkers/trolleys (tested on [this wooden baby walker on Amazon UK](https://www.amazon.co.uk/dp/B0CKTQJLCL)) with `12 mm` dowel axles and `13.5 mm` frame holes (`12 mm` frame thickness). Lets you tune rolling resistance smoothly from **free-running** all the way down to **wheel-traction limit** so new walkers don't outrun the trolley.
 
 ## Parts & Bill of Materials
 

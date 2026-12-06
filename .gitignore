@@ -1,0 +1,10 @@
+# SolidCraft lock/backup files
+*.lock
+*.bak
+.~*
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
